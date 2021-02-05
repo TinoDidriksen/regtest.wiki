@@ -1,1 +1,0 @@
-Screenshots of current regression test suite.
